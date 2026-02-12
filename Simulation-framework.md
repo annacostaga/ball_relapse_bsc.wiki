@@ -2,7 +2,7 @@
 
 ## Overview
 
-This repository `src/gene_centric_simulations/` provides a minimal simulation framework for studying regression models under biologically structured effect patterns.
+This repository `src/simulation_framework/` provides a minimal simulation framework for studying regression models under biologically structured effect patterns.
 
 The framework enables controlled experiments involving:
 
